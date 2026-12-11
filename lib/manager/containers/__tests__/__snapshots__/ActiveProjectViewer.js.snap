@@ -496,6 +496,7 @@ exports[`lib > manager > ActiveProjectViewer should render with newly created pr
                 hideTutorial={false}
                 jobMonitor={
                   Object {
+                    "interval": null,
                     "jobs": Array [],
                     "retired": Array [],
                     "timer": null,
@@ -955,6 +956,7 @@ exports[`lib > manager > ActiveProjectViewer should render with newly created pr
                     expanded={true}
                     jobMonitor={
                       Object {
+                        "interval": null,
                         "jobs": Array [],
                         "retired": Array [],
                         "timer": null,
@@ -970,6 +972,7 @@ exports[`lib > manager > ActiveProjectViewer should render with newly created pr
                       fixedHeight={300}
                       jobMonitor={
                         Object {
+                          "interval": null,
                           "jobs": Array [],
                           "retired": Array [],
                           "timer": null,
